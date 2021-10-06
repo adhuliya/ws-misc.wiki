@@ -3,3 +3,4 @@ Static Files Server Workspace
 * <https://github.com/adhuliya/ws-misc/wiki/Static-Files-Server-Workspace>
 * <https://www.nginx.com/resources/wiki/start/>
 * <https://www.youtube.com/watch?v=Y3-q7n_7i8k>
+* <https://docs.nginx.com/nginx/admin-guide/web-server/serving-static-content/>
