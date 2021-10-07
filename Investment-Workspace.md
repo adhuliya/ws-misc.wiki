@@ -11,4 +11,7 @@ Open the following windows in the browser to start working:
 
 Notes
 -----------------
-
+One indication of the direction of economy is `Indian Railways' freight loading data`.
+If there is an increase in the fright loading quantity then it is an indicator of
+higher economic activity. Similarly import/export figures is also a good figure to
+know about.
