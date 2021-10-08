@@ -2,7 +2,7 @@ Health Workspace
 ========================
 
 * <https://github.com/adhuliya/ws-misc/wiki/Health-Workspace>
-* <https://www.youtube.com/watch?v=SdVtXC-oq5o>
+* [Yoga for a healthy liver](https://www.youtube.com/watch?v=SdVtXC-oq5o)
 
 Notes
 ----------------
