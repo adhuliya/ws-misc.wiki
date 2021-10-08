@@ -6,5 +6,6 @@ Linux Workspace
 
 Notes
 -------------
-* [systemd](https://wiki.archlinux.org/title/systemd)
+* systemd
+   * [systemd](https://wiki.archlinux.org/title/systemd)
    * `man systemd`, `man systemctl`, ...
