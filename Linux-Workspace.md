@@ -18,3 +18,8 @@ Notes
 Hibernation in Linux / LXQT
 -----------------------------------
 Hibernation using LXQT power manager worked after following the steps in [this blog](https://fitzcarraldoblog.wordpress.com/2018/07/14/configuring-lubuntu-18-04-to-enable-hibernation-using-a-swap-file/).
+
+Other Resources
+----------------------------
+* <https://01.org/blogs/qwang59/2018/how-achieve-s0ix-states-linux>
+
