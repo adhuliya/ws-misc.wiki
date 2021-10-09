@@ -13,3 +13,7 @@ Notes
    * [Getting Started](https://linuxize.com/post/getting-started-with-tmux/)
    * [tmux guide](https://tmuxguide.readthedocs.io/en/latest/tmux/tmux.html)
    * [tmux essentials](https://www.youtube.com/watch?v=Yl7NFenTgIo)
+
+Hibernation in Linux / LXQT
+-----------------------------------
+Hibernation using LXQT power manager worked after following the steps in [this blog](https://fitzcarraldoblog.wordpress.com/2018/07/14/configuring-lubuntu-18-04-to-enable-hibernation-using-a-swap-file/).
