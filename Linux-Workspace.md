@@ -24,5 +24,5 @@ Also, [this resource](https://askubuntu.com/a/1114240/777713) is useful to assoc
 
 Other Resources
 ----------------------------
-* <https://01.org/blogs/qwang59/2018/how-achieve-s0ix-states-linux>
+* [Linux and the Intel's S0IX States](https://01.org/blogs/qwang59/2018/how-achieve-s0ix-states-linux)
 
