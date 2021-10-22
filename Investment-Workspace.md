@@ -7,6 +7,7 @@ Open the following windows in the browser to start working:
 * <https://kite.zerodha.com/dashboard>
 * <https://www.screener.in/watchlist>
 * <https://www.moneycontrol.com/>
+* <https://zerodha.com/varsity/chapter/regulators/>
 
 
 Notes
