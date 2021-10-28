@@ -7,3 +7,6 @@ Static Files Server Workspace
 
 
 * [Nginx-uWSGI-Django](https://www.youtube.com/watch?v=ZpR1W-NWnp4)
+* [Best practices for building secure Docker images](https://www.youtube.com/watch?v=LmUw2H6JgJo)
+
+* [Video Streaming - Unwatched](https://www.youtube.com/watch?v=Js1OlvRNsdI)
