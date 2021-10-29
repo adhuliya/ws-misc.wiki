@@ -17,6 +17,16 @@ If there is an increase in the fright loading quantity then it is an indicator o
 higher economic activity. Similarly import/export figures is also a good figure to
 know about.
 
+Economic Data Sources
+----------------------------
+* <https://dea.gov.in/monthly-economic-report-table> (Good)
+* <https://powermin.gov.in/en/content/power-sector-glance-all-india> (Good)
+* <https://tradingeconomics.com/india/indicators> (Good)
+* <https://data.worldbank.org/country/IN>
+* <https://www.statista.com/>
+* <https://www.imf.org/en/Publications/REO/APAC/Issues/2021/08/12/regional-economic-outlook-for-asia-and-pacific>
+
+
 Terms
 -------------------
 * [Book Value](https://www.investopedia.com/terms/b/bookvalue.asp)
