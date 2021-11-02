@@ -3,6 +3,7 @@ Linux Workspace
 
 * <https://github.com/adhuliya/ws-misc/wiki/Linux-Workspace>
 * [Lubuntu Manual](https://manual.lubuntu.me/stable/index.html)
+* [Xfce Docs](https://docs.xfce.org/)
 
 
 Notes
