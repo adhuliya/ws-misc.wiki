@@ -22,6 +22,17 @@ Hibernation using LXQT power manager worked after following the steps in [this b
 
 Also, [this resource](https://askubuntu.com/a/1114240/777713) is useful to associate hibernate action to the power button.
 
+Later, I switched to Xfce window manager and the steps already done above worked well with it too.
+
+
+Xfce Screensaver/LockScreen Issue
+----------------------------
+Xfce' screensaver invokes a lock screen which doesn't allow a login. So I had to remove it
+and install `sudo apt-get install i3` and use the `i3lock` program and remove the xfce
+screensaver with `sudo apt-get remove xfce4-screensaver`. Removing the screensaver was
+necessary. I changed `Settings Editor > xfce4-session > LockCommand` to `i3lock -c 11511`.
+
+
 Other Resources
 ----------------------------
 * [Linux and the Intel's S0IX States](https://01.org/blogs/qwang59/2018/how-achieve-s0ix-states-linux)
