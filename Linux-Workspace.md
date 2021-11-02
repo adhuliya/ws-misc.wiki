@@ -34,6 +34,15 @@ screensaver with `sudo apt-get remove xfce4-screensaver`. Removing the screensav
 necessary. I changed `Settings Editor > xfce4-session > LockCommand` to `i3lock -c 11511`.
 
 
+Starting Ubuntu in terminal mode
+--------------------------------------
+Now I have started opening ubuntu in terminal mode and then start `startxfce4`
+if needed and keep putting the system to hibernate to save current work and boot time.
+I needed to change the `/etc/default/grub` and set the default boot target to `multi-user.target`
+using `systemctl`.
+(Ref: https://askubuntu.com/a/859637)
+
+
 Other Resources
 ----------------------------
 * [Linux and the Intel's S0IX States](https://01.org/blogs/qwang59/2018/how-achieve-s0ix-states-linux)
