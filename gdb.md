@@ -13,4 +13,6 @@
 
 * `display $esp` continue display esp registers in gdb command line.
 
+* `x $eax` shows the contents at address the eax has as its contents.
+
 See Also: <https://stackoverflow.com/questions/5429137/how-to-print-register-values-in-gdb>
