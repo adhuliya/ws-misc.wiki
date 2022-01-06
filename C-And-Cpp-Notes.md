@@ -7,3 +7,4 @@ C++ standard draft:
 Exceptions
 ---------------------
 * [GNU's -fno-exceptions](https://gcc.gnu.org/onlinedocs/libstdc++/manual/using_exceptions.html)
+* [C++ Exception Unwinding](http://stffrdhrn.github.io/software/toolchain/openrisc/2020/12/13/cxx-exception-unwinding.html)
